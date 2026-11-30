@@ -1,6 +1,6 @@
 ---
 title: Bài 3 — Một số thiết bị mạng thông dụng
-desc: Nhận biết hub, switch, WAP, router và cách kết nối Internet trong gia đình, trên xe khách.
+desc: Tất tần tật về trí tuệ nhân tạo
 ---
 
 # Bài 3: Một số thiết bị mạng thông dụng
